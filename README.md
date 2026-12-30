@@ -133,24 +133,3 @@ If you find our paper and code useful in your research, please consider giving a
 
 
 
-## Citing this fork
-
-For the original work, please cite [SkyworkAI/Vitron](https://github.com/SkyworkAI/Vitron) and follow its citation instructions. Use the entry below to identify this fork.
-
-Fork maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
-
-<details>
-<summary>📚 <i>BibTeX</i></summary>
-
-```bibtex
-@misc{aydogan2024vitron,
-  author       = {{SkyworkAI/Vitron contributors} and Gökay Aydoğan},
-  title        = {{Vitron (gokayfem fork of SkyworkAI/Vitron)}},
-  year         = {2024},
-  howpublished = {\url{https://github.com/gokayfem/Vitron}},
-  note         = {GitHub fork of SkyworkAI/Vitron, maintained by gokayfem},
-  url          = {https://github.com/gokayfem/Vitron}
-}
-```
-
-</details>
